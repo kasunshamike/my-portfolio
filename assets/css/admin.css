@@ -1,0 +1,77 @@
+body.admin-body, body.admin-login-body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #0f0f14;
+    color: #e4e4e7;
+    min-height: 100vh;
+}
+
+.admin-login-body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    background: #18181f;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.admin-sidebar {
+    background: #12121a;
+    border-right: 1px solid rgba(255,255,255,0.06);
+    min-height: calc(100vh - 56px);
+}
+
+.admin-sidebar .nav-link {
+    color: #a1a1aa;
+    border-radius: 8px;
+    margin-bottom: 2px;
+    padding: 0.6rem 1rem;
+}
+
+.admin-sidebar .nav-link:hover {
+    background: rgba(99, 102, 241, 0.15);
+    color: #fff;
+}
+
+.admin-main { padding-left: 1rem; }
+
+.admin-card, .stat-card {
+    background: #18181f;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-card h3 { font-size: 2rem; font-weight: 700; margin: 0.5rem 0; }
+.stat-card p { color: #a1a1aa; margin: 0; font-size: 0.9rem; }
+.stat-icon { font-size: 2rem; opacity: 0.8; }
+
+.admin-form .form-control, .admin-form .form-select {
+    background: #0f0f14;
+    border-color: rgba(255,255,255,0.1);
+    color: #fff;
+}
+
+.admin-form .form-control:focus {
+    background: #0f0f14;
+    border-color: #6366f1;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(99,102,241,0.25);
+}
+
+.table-dark { --bs-table-bg: transparent; }
+
+.message-item {
+    background: #12121a;
+    border: 1px solid rgba(255,255,255,0.06) !important;
+}

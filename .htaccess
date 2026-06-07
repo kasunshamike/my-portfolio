@@ -1,0 +1,31 @@
+# Portfolio CMS - Apache configuration
+
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to sensitive folders
+    RewriteRule ^config/ - [F,L]
+    RewriteRule ^includes/ - [F,L]
+    RewriteRule ^cache/ - [F,L]
+
+    # SEO-friendly URLs (optional)
+    RewriteRule ^about$ about.php [L]
+    RewriteRule ^projects$ projects.php [L]
+    RewriteRule ^blog$ blog.php [L]
+    RewriteRule ^contact$ contact.php [L]
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Protect config files
+<FilesMatch "\.(sql|env|ini|log)$">
+    Require all denied
+</FilesMatch>
